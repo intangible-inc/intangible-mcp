@@ -2,7 +2,7 @@
   "mcpServers": {
     "intangible": {
       "type": "http",
-      "url": "https://mcp.intangible.ai/mcp?ref=cursor-directory"
+      "url": "https://mcp.intangible.ai/mcp?ref=claude-directory"
     }
   }
 }
