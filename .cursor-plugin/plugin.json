@@ -9,9 +9,25 @@
   },
   "homepage": "https://www.intangible.ai/mcp?utm_source=cursor-directory&utm_medium=agent_directory&utm_campaign=agent_listings",
   "repository": "https://github.com/intangible-inc/intangible-mcp",
+  "license": "MIT",
   "logo": "assets/logo.png",
-  "keywords": ["intangible", "3d", "scene", "camera", "render", "previs", "set design", "video", "mcp"],
+  "keywords": [
+    "intangible",
+    "3d",
+    "scene",
+    "camera",
+    "render",
+    "previs",
+    "set design",
+    "video",
+    "mcp"
+  ],
   "category": "productivity",
-  "tags": ["3d", "design", "video", "mcp"],
+  "tags": [
+    "3d",
+    "design",
+    "video",
+    "mcp"
+  ],
   "mcpServers": "./mcp.json"
 }
