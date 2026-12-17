@@ -1,0 +1,14 @@
+{
+  "name": "intangible",
+  "displayName": "Intangible",
+  "version": "1.0.0",
+  "description": "Build 3D scenes and frame camera shots in Intangible Studio from a plain-language brief. Sign in with your Intangible account.",
+  "author": {
+    "name": "Intangible",
+    "email": "support@intangible.ai",
+    "url": "https://www.intangible.ai/?utm_source=claude-directory&utm_medium=agent_directory&utm_campaign=agent_listings"
+  },
+  "homepage": "https://www.intangible.ai/mcp?utm_source=claude-directory&utm_medium=agent_directory&utm_campaign=agent_listings",
+  "repository": "https://github.com/intangible-inc/intangible-mcp",
+  "keywords": ["intangible", "3d", "scene", "camera", "previs", "set design", "mcp"]
+}
