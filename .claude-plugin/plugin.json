@@ -10,5 +10,14 @@
   },
   "homepage": "https://www.intangible.ai/mcp?utm_source=claude-directory&utm_medium=agent_directory&utm_campaign=agent_listings",
   "repository": "https://github.com/intangible-inc/intangible-mcp",
-  "keywords": ["intangible", "3d", "scene", "camera", "previs", "set design", "mcp"]
+  "license": "MIT",
+  "keywords": [
+    "intangible",
+    "3d",
+    "scene",
+    "camera",
+    "previs",
+    "set design",
+    "mcp"
+  ]
 }
