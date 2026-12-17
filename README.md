@@ -153,6 +153,13 @@ In Perplexity, go to **Customize › Connectors › Custom connector › Add MCP
 
 Add `https://mcp.intangible.ai/mcp` as a remote MCP server using Streamable HTTP, leave client ID and secret blank, and approve access on the Intangible page that opens. Clients that only run local (stdio) servers can't connect to Intangible MCP. [Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-other-agents)
 
+## Install as a Gemini CLI extension or Cursor plugin
+
+This repo is also a Gemini CLI extension and a Cursor plugin, so you can add Intangible MCP without editing settings files.
+
+- **Gemini CLI:** run `gemini extensions install https://github.com/intangible-inc/intangible-mcp`, then `/mcp auth intangible` and approve access. The extension also adds `GEMINI.md`, a short guide that tells Gemini how to work with Intangible Studio.
+- **Cursor:** install the **Intangible** plugin from [cursor.directory](https://cursor.directory), or add the server with the `mcp.json` in this repo. Then click **Connect** in Cursor's MCP settings and approve access.
+
 ## Example requests and what to expect
 
 Each example assumes one Intangible Studio tab is open on your project. Send them in order to go from brief to finished render.

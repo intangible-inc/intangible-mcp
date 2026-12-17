@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "intangible": {
+      "type": "http",
+      "url": "https://mcp.intangible.ai/mcp?ref=cursor-directory"
+    }
+  }
+}

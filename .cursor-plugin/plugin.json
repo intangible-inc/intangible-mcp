@@ -1,0 +1,17 @@
+{
+  "name": "intangible",
+  "displayName": "Intangible",
+  "version": "1.0.0",
+  "description": "Build 3D scenes, place cameras and render images and video for previs, set design, ads and product shots. Your agent builds the scene in Intangible Studio from a plain-language brief. Sign in with your Intangible account.",
+  "author": {
+    "name": "Intangible",
+    "email": "support@intangible.ai"
+  },
+  "homepage": "https://www.intangible.ai/mcp?utm_source=cursor-directory&utm_medium=agent_directory&utm_campaign=agent_listings",
+  "repository": "https://github.com/intangible-inc/intangible-mcp",
+  "logo": "assets/logo.png",
+  "keywords": ["intangible", "3d", "scene", "camera", "render", "previs", "set design", "video", "mcp"],
+  "category": "productivity",
+  "tags": ["3d", "design", "video", "mcp"],
+  "mcpServers": "./mcp.json"
+}

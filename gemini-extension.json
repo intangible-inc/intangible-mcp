@@ -1,0 +1,15 @@
+{
+  "name": "intangible",
+  "version": "1.0.0",
+  "description": "Build 3D scenes, place cameras and render images and video for previs and set design. Sign in with Intangible.",
+  "mcpServers": {
+    "intangible": {
+      "httpUrl": "https://mcp.intangible.ai/mcp?ref=gemini-cli",
+      "oauth": {
+        "enabled": true
+      },
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
