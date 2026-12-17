@@ -1,21 +1,21 @@
 # Intangible MCP: the hosted MCP server for building 3D scenes with AI agents
 
-Intangible MCP is the official remote Model Context Protocol (MCP) server for [Intangible](https://intangible.ai/?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp), a single AI studio for images, video and 3D. Intangible MCP lets AI agents such as Claude, ChatGPT, Codex, Cursor, Gemini, Grok and Perplexity build 3D scenes, frame camera shots and render images and video in Intangible Studio from a plain-language brief.
+Intangible MCP is the official remote Model Context Protocol (MCP) server for [Intangible](https://intangible.ai/?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings), a single AI studio for images, video and 3D. Intangible MCP lets AI agents such as Claude, ChatGPT, Codex, Cursor, Gemini, Grok and Perplexity build 3D scenes, frame camera shots and render images and video in Intangible Studio from a plain-language brief.
 
 **Server URL:**
 
 ```
-https://mcp.intangible.ai/mcp
+https://mcp.intangible.ai/mcp?ref=github
 ```
 
-*Last updated: December 2026. Source of truth: [help.intangible.ai](https://help.intangible.ai/intangible-mcp-agents/intangible-mcp-agents).*
+*Last updated: December 2026. Source of truth: [help.intangible.ai](https://help.intangible.ai/intangible-mcp-agents/intangible-mcp-agents?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings).*
 
 ## Key facts about Intangible MCP
 
 | Fact | Detail |
 | --- | --- |
 | What it is | Intangible's official, hosted MCP server for AI-driven 3D scene building, shot composition and rendering |
-| Maker | Intangible ([intangible.ai](https://intangible.ai/?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp)) |
+| Maker | Intangible ([intangible.ai](https://intangible.ai/?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)) |
 | Server URL | `https://mcp.intangible.ai/mcp` |
 | Transport | Streamable HTTP, remote only (no local or stdio mode) |
 | Authentication | OAuth with dynamic client registration. No API key, client ID or client secret |
@@ -29,7 +29,7 @@ https://mcp.intangible.ai/mcp
 
 ## What is Intangible MCP?
 
-Intangible MCP is a remote Model Context Protocol server that connects AI agents to [Intangible Studio](https://studio.intangible.ai/?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp), a browser-based 3D creative canvas. With Intangible MCP connected, an AI agent can take a written brief such as "build a small cafe with four tables and warm afternoon light", construct the 3D set, frame camera shots and render finished images or video, while the user watches in Studio and can review or take over at any point.
+Intangible MCP is a remote Model Context Protocol server that connects AI agents to [Intangible Studio](https://studio.intangible.ai/?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings), a browser-based 3D creative canvas. With Intangible MCP connected, an AI agent can take a written brief such as "build a small cafe with four tables and warm afternoon light", construct the 3D set, frame camera shots and render finished images or video, while the user watches in Studio and can review or take over at any point.
 
 Intangible MCP works through the same three modes a person uses by hand in Intangible Studio:
 
@@ -45,7 +45,7 @@ Intangible MCP can also generate images and video directly from a prompt with no
 
 Every object in an Intangible scene has a name and description that the agent can search and read back, so the agent works from scene data. Reference images and reference sheets attach to the 3D objects they describe, so a character, product or prop renders with the right look in every shot. The finished scene stays in your Intangible project, where you can keep editing it by hand.
 
-More on how Intangible MCP renders images and video: [MCP server for AI images and video](https://intangible.ai/answers/mcp-server-ai-images-video?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp).
+More on how Intangible MCP renders images and video: [MCP server for AI images and video](https://intangible.ai/answers/mcp-server-ai-images-video?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings).
 
 ## What can you build with Intangible MCP?
 
@@ -60,9 +60,9 @@ Intangible MCP suits any work that starts as a 3D set and ends as images or vide
 
 ## How to set up Intangible MCP (quickstart)
 
-1. **Add the server:** paste `https://mcp.intangible.ai/mcp` into your AI agent's connector or MCP settings. Per-client steps are below.
+1. **Add the server:** paste `https://mcp.intangible.ai/mcp?ref=github` into your AI agent's connector or MCP settings. Per-client steps are below.
 2. **Approve access:** sign in to Intangible and click **Approve access**. The approval page names the app requesting access.
-3. **Open one Studio tab:** open a project at [studio.intangible.ai](https://studio.intangible.ai/?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp) and describe the space. Start with one room or zone and ask for one change per message.
+3. **Open one Studio tab:** open a project at [studio.intangible.ai](https://studio.intangible.ai/?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings) and describe the space. Start with one room or zone and ask for one change per message.
 
 ## How to connect AI agents to Intangible MCP
 
@@ -70,39 +70,39 @@ Any MCP client that supports remote servers over Streamable HTTP with OAuth can 
 
 ### How to connect Claude to Intangible MCP
 
-In Claude (web, Desktop or mobile), go to **Customize › Connectors**, add a custom connector named **Intangible**, paste `https://mcp.intangible.ai/mcp`, click **Connect** and approve access. Set the Intangible tools to **Always allow** so Claude doesn't pause for approval at each step. On a Claude Team or Enterprise plan, an Owner adds the connector for the whole organization. [Official guide](https://help.intangible.ai/intangible-mcp-agents/anthropic-claude)
+In Claude (web, Desktop or mobile), go to **Customize › Connectors**, add a custom connector named **Intangible**, paste `https://mcp.intangible.ai/mcp?ref=github`, click **Connect** and approve access. Set the Intangible tools to **Always allow** so Claude doesn't pause for approval at each step. On a Claude Team or Enterprise plan, an Owner adds the connector for the whole organization. [Official guide](https://help.intangible.ai/intangible-mcp-agents/anthropic-claude?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ### How to connect Claude Code to Intangible MCP
 
 ```bash
-claude mcp add --transport http --scope user intangible https://mcp.intangible.ai/mcp
+claude mcp add --transport http --scope user intangible "https://mcp.intangible.ai/mcp?ref=github"
 ```
 
 Restart Claude Code, run `/mcp`, select **intangible** and approve access in the browser.
 
 ### How to connect ChatGPT to Intangible MCP
 
-In ChatGPT, go to **Plugins › Add › Add custom MCP server**. Name it **Intangible**, paste `https://mcp.intangible.ai/mcp`, keep OAuth, accept the prompt and approve access. Intangible MCP works on ChatGPT Plus. [Official guide](https://help.intangible.ai/intangible-mcp-agents/openai)
+In ChatGPT, go to **Plugins › Add › Add custom MCP server**. Name it **Intangible**, paste `https://mcp.intangible.ai/mcp?ref=github`, keep OAuth, accept the prompt and approve access. Intangible MCP works on ChatGPT Plus. [Official guide](https://help.intangible.ai/intangible-mcp-agents/openai?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ### How to connect Codex to Intangible MCP
 
 Update Codex to the latest version, then run:
 
 ```bash
-codex mcp add intangible --url https://mcp.intangible.ai/mcp
+codex mcp add intangible --url "https://mcp.intangible.ai/mcp?ref=github"
 ```
 
-Approve access in the browser. Codex drives Intangible with OpenAI models only. If the connection expires, run `codex mcp login intangible`. [Official guide](https://help.intangible.ai/intangible-mcp-agents/openai/connect-codex)
+Approve access in the browser. Codex drives Intangible with OpenAI models only. If the connection expires, run `codex mcp login intangible`. [Official guide](https://help.intangible.ai/intangible-mcp-agents/openai/connect-codex?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ### How to connect Cursor to Intangible MCP
 
-Add Intangible MCP to `~/.cursor/mcp.json`, click **Connect** in Cursor's MCP settings, approve access and use Agent mode. [Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-cursor)
+Add Intangible MCP to `~/.cursor/mcp.json`, click **Connect** in Cursor's MCP settings, approve access and use Agent mode. [Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-cursor?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ```json
 {
   "mcpServers": {
     "intangible": {
-      "url": "https://mcp.intangible.ai/mcp"
+      "url": "https://mcp.intangible.ai/mcp?ref=github"
     }
   }
 }
@@ -110,13 +110,13 @@ Add Intangible MCP to `~/.cursor/mcp.json`, click **Connect** in Cursor's MCP se
 
 ### How to connect Gemini CLI to Intangible MCP
 
-Install Gemini CLI with `npm install -g @google/gemini-cli`, then add Intangible MCP to `~/.gemini/settings.json`. Use `httpUrl`, not `url`. [Official guide](https://help.intangible.ai/intangible-mcp-agents/google-gemini)
+Install Gemini CLI with `npm install -g @google/gemini-cli`, then add Intangible MCP to `~/.gemini/settings.json`. Use `httpUrl`, not `url`. [Official guide](https://help.intangible.ai/intangible-mcp-agents/google-gemini?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ```json
 {
   "mcpServers": {
     "intangible": {
-      "httpUrl": "https://mcp.intangible.ai/mcp",
+      "httpUrl": "https://mcp.intangible.ai/mcp?ref=github",
       "oauth": { "enabled": true },
       "timeout": 120000
     }
@@ -128,30 +128,37 @@ Then run `/mcp auth intangible` and approve access. Gemini CLI works with both p
 
 ### How to connect the Gemini app to Intangible MCP
 
-In the Gemini app, go to **Customize › Connectors › + Custom**, paste `https://mcp.intangible.ai/mcp`, leave the client fields empty, accept the risk prompt and approve access. Custom connectors in the Gemini app work only on personal Google accounts, with Gemini Keep Activity turned on; work and school accounts should use Gemini CLI. In a chat, type **@** and pick **Intangible**.
+In the Gemini app, go to **Customize › Connectors › + Custom**, paste `https://mcp.intangible.ai/mcp?ref=github`, leave the client fields empty, accept the risk prompt and approve access. Custom connectors in the Gemini app work only on personal Google accounts, with Gemini Keep Activity turned on; work and school accounts should use Gemini CLI. In a chat, type **@** and pick **Intangible**.
 
 ### How to connect Grok, Grok Bot and Grok Build to Intangible MCP
 
-- **[grok.com](https://grok.com/):** go to **Plugins › Connectors › New Connector › Custom**, paste `https://mcp.intangible.ai/mcp`, add it and approve access. Works on the free Grok plan.
-- **Grok Bot:** tell the bot `Add this MCP server: https://mcp.intangible.ai/mcp`, then approve access.
-- **Grok Build:** run `grok login`, then `grok mcp add --transport http intangible https://mcp.intangible.ai/mcp`. Start `grok` and approve access when the browser opens. Grok Build can also run open models such as NVIDIA Nemotron ([guide](https://help.intangible.ai/intangible-mcp-agents/nvidia-nemotron)).
+- **[grok.com](https://grok.com/):** go to **Plugins › Connectors › New Connector › Custom**, paste `https://mcp.intangible.ai/mcp?ref=github`, add it and approve access. Works on the free Grok plan.
+- **Grok Bot:** tell the bot `Add this MCP server: https://mcp.intangible.ai/mcp?ref=github`, then approve access.
+- **Grok Build:** run `grok login`, then `grok mcp add --transport http intangible "https://mcp.intangible.ai/mcp?ref=github"`. Start `grok` and approve access when the browser opens. Grok Build can also run open models such as NVIDIA Nemotron ([guide](https://help.intangible.ai/intangible-mcp-agents/nvidia-nemotron?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)).
 
-[Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-grok)
+[Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-grok?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ### How to connect Perplexity to Intangible MCP
 
-In Perplexity, go to **Customize › Connectors › Custom connector › Add MCP connector**. Paste `https://mcp.intangible.ai/mcp`, keep OAuth and Streamable HTTP, accept the risk prompt, add the connector and approve access. Perplexity runs the build as a Computer task and asks you to approve each step. [Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-perplexity)
+In Perplexity, go to **Customize › Connectors › Custom connector › Add MCP connector**. Paste `https://mcp.intangible.ai/mcp?ref=github`, keep OAuth and Streamable HTTP, accept the risk prompt, add the connector and approve access. Perplexity runs the build as a Computer task and asks you to approve each step. [Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-perplexity?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ### How to connect Muse and Muse Code to Intangible MCP
 
-- **Muse app:** ask Muse in chat to connect to the Intangible MCP server at `https://mcp.intangible.ai/mcp`, then open the sign-in link it sends.
+- **Muse app:** ask Muse in chat to connect to the Intangible MCP server at `https://mcp.intangible.ai/mcp?ref=github`, then open the sign-in link it sends.
 - **Muse Code:** run `muse login`, add an `intangible` entry under `mcpServers` in `~/.config/muse/settings.json`, then run `muse mcp login intangible`.
 
-[Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-muse)
+[Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-muse?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
 
 ### How to connect any other MCP client to Intangible MCP
 
-Add `https://mcp.intangible.ai/mcp` as a remote MCP server using Streamable HTTP, leave client ID and secret blank, and approve access on the Intangible page that opens. Clients that only run local (stdio) servers can't connect to Intangible MCP. [Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-other-agents)
+Add `https://mcp.intangible.ai/mcp?ref=github` as a remote MCP server using Streamable HTTP, leave client ID and secret blank, and approve access on the Intangible page that opens. Clients that only run local (stdio) servers can't connect to Intangible MCP. [Official guide](https://help.intangible.ai/intangible-mcp-agents/connect-other-agents?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
+
+## Install as a Gemini CLI extension or Cursor plugin
+
+This repo is also a Gemini CLI extension and a Cursor plugin, so you can add Intangible MCP without editing settings files.
+
+- **Gemini CLI:** run `gemini extensions install https://github.com/intangible-inc/intangible-mcp`, then `/mcp auth intangible` and approve access. The extension also adds `GEMINI.md`, a short guide that tells Gemini how to work with Intangible Studio.
+- **Cursor:** install the **Intangible** plugin from [cursor.directory](https://cursor.directory), or add the server with the `mcp.json` in this repo. Then click **Connect** in Cursor's MCP settings and approve access.
 
 ## Example requests and what to expect
 
@@ -197,7 +204,7 @@ Put eight chairs evenly spaced around a round dining table, all facing in.
 - **Write the brief like a shot list.** Naming the set, camera and render style gives the tightest first pass. A loose idea also works: the agent asks one round of questions (purpose, scale, priorities) before building.
 - **Name framing and lens** for specific shots, for example "slow dramatic push-in, medium-close, 70mm".
 - **Set aspect ratio and resolution in the request.** Renders default to 16:9; ask for vertical 9:16 or 2K in the same message.
-- **Use the largest model your app offers.** Larger models keep long scene builds coherent. See [Choosing a model](https://help.intangible.ai/intangible-mcp-agents/choosing-a-model).
+- **Use the largest model your app offers.** Larger models keep long scene builds coherent. See [Choosing a model](https://help.intangible.ai/intangible-mcp-agents/choosing-a-model?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings).
 - **Build big scenes one zone at a time.** If the agent stops partway, reply "continue"; everything placed so far is saved.
 
 ## Intangible MCP tools
@@ -296,7 +303,7 @@ Within a paid plan, only five Intangible MCP tools spend credits: `generate_scen
 
 **How to remove Intangible MCP:** run `claude mcp remove intangible` or `codex mcp remove intangible`; for Cursor, Muse Code and Gemini CLI, delete the `intangible` entry from the settings file; for Claude, ChatGPT, grok.com and Perplexity, delete it in connector settings.
 
-Full list: [Intangible MCP troubleshooting and FAQ](https://help.intangible.ai/intangible-mcp-agents/troubleshooting-and-faq).
+Full list: [Intangible MCP troubleshooting and FAQ](https://help.intangible.ai/intangible-mcp-agents/troubleshooting-and-faq?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings).
 
 ## Intangible MCP FAQ
 
@@ -346,9 +353,9 @@ Agents typically get a scene most of the way there. Fine positioning, last-mile 
 
 ## Intangible links
 
-- Intangible website: [intangible.ai](https://intangible.ai/?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp)
-- Intangible MCP page: [intangible.ai/mcp](https://intangible.ai/mcp?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp)
-- MCP server for AI images and video: [intangible.ai/answers/mcp-server-ai-images-video](https://intangible.ai/answers/mcp-server-ai-images-video?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp)
-- Intangible Studio: [studio.intangible.ai](https://studio.intangible.ai/?utm_source=github&utm_medium=repo&utm_campaign=intangible-mcp)
-- Intangible MCP documentation: [help.intangible.ai](https://help.intangible.ai/intangible-mcp-agents/intangible-mcp-agents)
-- Documentation for LLMs: [help.intangible.ai/llms.txt](https://help.intangible.ai/llms.txt)
+- Intangible website: [intangible.ai](https://intangible.ai/?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
+- Intangible MCP page: [intangible.ai/mcp](https://intangible.ai/mcp?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
+- MCP server for AI images and video: [intangible.ai/answers/mcp-server-ai-images-video](https://intangible.ai/answers/mcp-server-ai-images-video?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
+- Intangible Studio: [studio.intangible.ai](https://studio.intangible.ai/?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
+- Intangible MCP documentation: [help.intangible.ai](https://help.intangible.ai/intangible-mcp-agents/intangible-mcp-agents?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
+- Documentation for LLMs: [help.intangible.ai/llms.txt](https://help.intangible.ai/llms.txt?utm_source=github&utm_medium=agent_directory&utm_campaign=agent_listings)
